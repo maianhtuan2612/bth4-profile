@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mai Anh Tuấn - Giới thiệu bản thân</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --card: #ffffff;
+      --text: #162032;
+      --muted: #526075;
+      --accent: #0f4c81;
+      --border: #dce4ef;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 860px;
+      margin: 32px auto;
+      padding: 0 16px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 20px;
+    }
+    .hero {
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .hero img {
+      width: 112px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+    }
+    h1, h2 { margin-top: 0; color: var(--accent); }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px;
+      text-align: left;
+    }
+    th { background: #eef4fa; }
+    form { display: grid; gap: 12px; }
+    input, textarea, button {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      font-size: 15px;
+    }
+    button {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+    }
+    @media (max-width: 600px) {
+      .hero { flex-direction: column; text-align: center; }
+      table, thead, tbody, tr, th, td { font-size: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="card hero">
+      <img src="avatar.jpg" alt="Ảnh đại diện sinh viên Mai Anh Tuấn" />
+      <div>
+        <h1>Mai Anh Tuấn</h1>
+        <p>Sinh viên CNTT 3 – K67, Trường Đại học Giao thông Vận tải (MSSV: 261221639). Quan tâm tới mạng máy tính, phát triển web và hệ thống.</p>
+        <p>Liên kết: <a href="https://github.com/maianhtuan2612" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Kỹ năng đang rèn luyện</h2>
+      <ul>
+        <li>HTML5, CSS3 và tư duy giao diện responsive</li>
+        <li>Mạng máy tính cơ bản, Cisco Packet Tracer và chẩn đoán CMD</li>
+        <li>Quản lý mã nguồn với Git và GitHub Pages</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Thông tin học tập</h2>
+      <table>
+        <thead>
+          <tr><th>Mục</th><th>Chi tiết</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Họ và tên</td><td>Mai Anh Tuấn</td></tr>
+          <tr><td>MSSV</td><td>261221639</td></tr>
+          <tr><td>Lớp</td><td>CNTT 3 – K67</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Liên hệ</h2>
+      <form onsubmit="alert('Đã ghi nhận lời nhắn mẫu.'); return false;">
+        <input type="text" placeholder="Họ tên của bạn" required />
+        <input type="email" placeholder="Email của bạn" required />
+        <textarea rows="4" placeholder="Nội dung liên hệ..." required></textarea>
+        <button type="submit">Gửi liên hệ</button>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
